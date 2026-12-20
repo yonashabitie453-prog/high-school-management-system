@@ -1,0 +1,6 @@
+{
+  "name": "Meridian High School Management System",
+  "description": "Manage students, faculty, classes, daily attendance, gradebooks, and school announcements in one workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
